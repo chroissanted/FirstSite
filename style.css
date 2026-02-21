@@ -1,0 +1,16 @@
+body {
+    
+    background-color:#b54f2d;
+    font-family: "DM sans" , sans-serif;
+}
+    
+
+h1 { 
+    color: #d1c7ae;
+    size: 40px;
+}
+.container {
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+}
